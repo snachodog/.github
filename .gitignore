@@ -1,0 +1,6 @@
+# Local Claude Code instructions — machine-specific, not committed
+CLAUDE.local.md
+
+# Other AI tool local configs
+.aider*
+.cursor/rules.local
